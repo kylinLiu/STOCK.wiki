@@ -30,6 +30,22 @@ https://flash-api.xuangubao.cn/api/plate/data?fields=plate_id,plate_name,core_av
 6.kzz列表
 https://www.jisilu.cn/webapi/cb/list_new/
 
+accept: application/json, text/plain, */*
+accept-encoding: gzip, deflate, br
+accept-language: zh-CN,zh;q=0.9,en;q=0.8
+columns: 1,70,2,3,5,6,11,12,14,15,16,29,30,32,34,44,46,47,50,52,53,54,56,57,58,59,60,62,63,67
+cookie: kbz_newcookie=1; kbzw__Session=uib7mbqc92jd6ifor8pkg0l3n6; Hm_lvt_164fe01b1433a19b507595a43bf58262=1675935931,1676363388; kbzw__user_login=7Obd08_P1ebax9aX4tviyuXk6OXWkZyh6dbc7OPm1Nq_1KKo3sSmkqauqJ-voNyVqparp6jdk9OZqdvYod6kqZatlpiyoO3K1L_RpKadrJ-tkq6CsqTIub_NjMHo79Ll2NiRq4-nl5vPyt7F4_DoicfAl5Omj6eyk8_K3peotJXhr6CggrfR5-PYz8bSrN3tpJ6so6WVrIGfwrvMrryNlOXe1N6MvsfZzOagk7vJ4tDh3qSaqpylkqSRpaeTy8LWwubipJ6so6WVrA..; Hm_lpvt_164fe01b1433a19b507595a43bf58262=1676363735
+if-modified-since: Tue, 14 Feb 2023 08:29:22 GMT
+init: 1
+referer: https://www.jisilu.cn/web/data/cb/list
+sec-ch-ua: "Chromium";v="110", "Not A(Brand";v="24", "Google Chrome";v="110"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+sec-fetch-dest: empty
+sec-fetch-mode: cors
+sec-fetch-site: same-origin
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36
+
 table
 板块信息表
 CREATE TABLE `xgb_plate` (
