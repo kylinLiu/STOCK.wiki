@@ -29,10 +29,11 @@ table
 CREATE TABLE `xgb_plate` (
   `plate` bigint NOT NULL,
   `plate_name` varchar(255) DEFAULT NULL,
-  `plate_type` tinyint DEFAULT 0,
+  `plate_type` tinyint DEFAULT '0',
   `create_time` bigint NOT NULL,
   `update_time` bigint NOT NULL,
-  PRIMARY key (`plate`),
+  PRIMARY KEY (`plate`),
+  KEY `idx_plate_typee` (`plate_type`),
   KEY `idx_create_time` (`create_time`),
   KEY `idx_update_time` (`update_time`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
