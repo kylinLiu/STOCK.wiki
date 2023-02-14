@@ -33,7 +33,7 @@ CREATE TABLE `xgb_plate` (
   `create_time` bigint NOT NULL,
   `update_time` bigint NOT NULL,
   PRIMARY KEY (`plate`),
-  KEY `idx_plate_typee` (`plate_type`),
+  KEY `idx_plate_type` (`plate_type`),
   KEY `idx_create_time` (`create_time`),
   KEY `idx_update_time` (`update_time`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
