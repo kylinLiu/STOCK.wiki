@@ -4,6 +4,8 @@ Welcome to the STOCK wiki!
 
 日k,板块标签
 
+板块涨跌幅，成分股涨跌幅
+
 个股今开大于昨收，当日最高价于今开涨跌幅
 
 kzz
