@@ -12,5 +12,17 @@ kzz
 
 板块
 
+url
+
 1.板块成分股
 https://flash-api.xuangubao.cn/api/plate/plate_set?id=84058014&display_premium_stock=true
+
+table
+个股板块关系表
+CREATE TABLE `stock_plate` (
+  `symbol` char(10) NOT NULL,
+  `plate` bigint NOT NULL,
+  `plate_type` tinyint DEFAULT '0',
+  UNIQUE KEY `stock_plate_unique` (`symbol`,`plate`),
+  KEY `idx_plate` (`plate`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
