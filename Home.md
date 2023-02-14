@@ -16,13 +16,36 @@ url
 
 1.板块成分股
 https://flash-api.xuangubao.cn/api/plate/plate_set?id=84058014&display_premium_stock=true
+2.全部板块
+https://flash-api.xuangubao.cn/api/plate/rank?field=core_avg_pcp&type=0
+3.行业板块
+https://flash-api.xuangubao.cn/api/plate/rank?field=core_avg_pcp&type=2
+4.概念板块
+https://flash-api.xuangubao.cn/api/plate/rank?field=core_avg_pcp&type=1
+
 
 table
+板块信息表
+CREATE TABLE `xgb_plate` (
+  `plate` bigint NOT NULL,
+  `plate_name` varchar(255) DEFAULT NULL,
+  `plate_type` tinyint DEFAULT 0,
+  `create_time` bigint NOT NULL,
+  `update_time` bigint NOT NULL,
+  PRIMARY key (`plate`),
+  KEY `idx_create_time` (`create_time`),
+  KEY `idx_update_time` (`update_time`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
+
 个股板块关系表
-CREATE TABLE `stock_plate` (
+CREATE TABLE `xgb_stock_plate` (
   `symbol` char(10) NOT NULL,
   `plate` bigint NOT NULL,
   `plate_type` tinyint DEFAULT '0',
+  `create_time` bigint NOT NULL,
+  `update_time` bigint NOT NULL,
   UNIQUE KEY `stock_plate_unique` (`symbol`,`plate`),
-  KEY `idx_plate` (`plate`)
+  KEY `idx_plate` (`plate`),
+  KEY `idx_create_time` (`create_time`),
+  KEY `idx_update_time` (`update_time`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
