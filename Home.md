@@ -86,4 +86,10 @@ CREATE TABLE `xgb_symbol_data_d` (
   KEY `idx_create_time` (`create_time`),
   KEY `idx_update_time` (`update_time`),
   KEY `idx_tradedate` (`tradedate`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
+
+
+日志
+2023-02-14，个股，kzz日k入库；板块信息，板块成分股，kzz个股关系入库；
+2023-02-15，以42193042为例，验证成分股今开>昨收的比例>=60%时，最高价是否超过开盘价；
+
