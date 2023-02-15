@@ -81,8 +81,9 @@ CREATE TABLE `xgb_symbol_data_d` (
   `d_type` char(10) NOT NULL,
   `create_time` bigint NOT NULL,
   `update_time` bigint NOT NULL,
+  `tradedate` datetime DEFAULT NULL,
   UNIQUE KEY `kzz_data_m_unique` (`symbol`,`ts`,`d_type`),
   KEY `idx_create_time` (`create_time`),
-  KEY `idx_update_time` (`update_time`)
-
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
+  KEY `idx_update_time` (`update_time`),
+  KEY `idx_tradedate` (`tradedate`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3
