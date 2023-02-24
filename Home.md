@@ -98,3 +98,38 @@ CREATE TABLE `xgb_symbol_data_d` (
 
 结论1
 前一天 False False True False 
+All
+False False Truee False	74610	0.1907384115102617
+Truee False Truee Truee	68784	0.1758444028591588
+Truee False Truee False	51521	0.13171201848840897
+Truee False False False	11115	0.028415191582047427
+False False False False	10171	0.026001881563743084
+False False Truee Truee	144092	0.3683672321583786
+Truee Truee Truee False	9834	0.02514035033898825
+Truee Truee False False	3493	0.008929758362221473
+Truee Truee Truee Truee	17544	0.04485075313679173
+
+
+False False Truee Truee >=0.7
+False False Truee False	750	0.17981299448573485
+Truee False Truee Truee	501	0.12011508031647088
+False False Truee Truee	1975	0.4735075521457684
+Truee False Truee False	401	0.09614001438503957
+False False False False	143	0.03428434428194677
+Truee Truee Truee False	87	0.02085830736034524
+Truee Truee Truee Truee	163	0.03907935746823304
+Truee False False False	87	0.02085830736034524
+Truee Truee False False	64	0.015344042196116039
+
+
+
+anti False False Truee Truee >=0.7
+Truee False Truee Truee	4236	0.29591337757596925
+Truee Truee Truee False	1669	0.11659098847362906
+Truee Truee Truee Truee	2641	0.18449179182675515
+Truee False False False	233	0.016276632902549774
+Truee False Truee False	2540	0.1774362556758645
+False False Truee Truee	1975	0.1379671673070206
+False False Truee False	708	0.04945860984980789
+Truee Truee False False	254	0.01774362556758645
+False False False False	59	0.0041215508208173246
