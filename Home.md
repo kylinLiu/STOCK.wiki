@@ -109,6 +109,18 @@ Truee Truee Truee False	9834	0.02514035033898825
 Truee Truee False False	3493	0.008929758362221473
 Truee Truee Truee Truee	17544	0.04485075313679173
 
+Truee Truee Truee Truee >=0.7
+
+False False Truee Truee	2641	0.4478548414448024
+Truee False Truee Truee	986	0.16720366287943023
+Truee False Truee False	535	0.0907240969984738
+False False Truee False	1110	0.18823130405290825
+False False False False	127	0.02153637442767509
+Truee False False False	143	0.02424961845005935
+Truee Truee Truee Truee	221	0.037476683059182635
+Truee Truee Truee False	113	0.01916228590808886
+Truee Truee False False	21	0.0035611327793793456
+
 
 False False Truee Truee >=0.7
 False False Truee False	750	0.17981299448573485
